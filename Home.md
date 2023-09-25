@@ -1,4 +1,7 @@
-# Virtual Production
+## Tasks
+
+- Research renowned software and hardware requirements for full scope of VP projects
+- Research options for version control tool and remote hosting
 
 ## Temporary Notes
 
@@ -16,4 +19,6 @@ Set components :
 Version Control :
 - <https://docs.unrealengine.com/5.1/en-US/using-source-control-in-the-unreal-editor/>
 - <https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github>
-- <https://learn.microsoft.com/en-us/azure/devops/repos/get-started/what-is-repos?view=azure-devops>
+- Azure DevOps
+  - <https://learn.microsoft.com/en-us/azure/devops/repos/get-started/what-is-repos?view=azure-devops>
+  - <https://learn.microsoft.com/en-us/azure/devops/extend/develop/data-storage?view=azure-devops>
