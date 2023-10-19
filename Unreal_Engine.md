@@ -1,3 +1,6 @@
+## Epic Visualization studio guide
+ -https://dev.epicgames.com/community/learning/paths/XRe/unreal-engine-virtual-production-visualization-guide
+
 ## Tasks
 
 - review pipeline workflow from UE to Disguise
